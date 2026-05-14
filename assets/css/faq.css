@@ -1,0 +1,187 @@
+/* ============================================
+   faq.css - استایل‌های صفحه سوالات متداول
+   پردیس رزرو - Pardis Reserve
+   ============================================ */
+
+/* هدر صفحه */
+.page-header-section {
+    position: relative;
+    padding: 140px 0 80px;
+    overflow: hidden;
+}
+.page-header-bg {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+.page-header-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, rgba(29,69,98,0.85), rgba(42,92,130,0.8));
+    z-index: 1;
+}
+.page-header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--white);
+}
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 16px;
+    gap: 8px;
+}
+.breadcrumb-item a { color: rgba(255,255,255,0.8); }
+.breadcrumb-item a:hover { color: var(--secondary); }
+.breadcrumb-item.active { color: #fff; font-weight: 600; }
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "\f054";
+    font-family: "Font Awesome 6 Pro";
+    font-weight: 900;
+    color: rgba(255,255,255,0.5);
+    margin: 0 8px;
+    font-size: 0.7rem;
+}
+.page-title {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+.page-subtitle {
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.85);
+}
+
+/* جستجو */
+.faq-search-box {
+    position: relative;
+    box-shadow: var(--shadow-md);
+    border-radius: 50px;
+}
+.faq-search-box i {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 1.2rem;
+}
+.faq-search-box .form-control {
+    height: 60px;
+    border-radius: 50px;
+    padding: 0 50px 0 20px;
+    border: 2px solid var(--border-color);
+    font-size: 1rem;
+    font-family: var(--font-primary);
+}
+.faq-search-box .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.1);
+}
+
+/* دسته‌بندی‌ها */
+.faq-categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.btn-category {
+    background: var(--white);
+    border: 2px solid var(--border-color);
+    color: var(--text-secondary);
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all var(--transition-fast);
+}
+.btn-category:hover,
+.btn-category.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+/* آکاردئون سفارشی */
+.faq-accordion-wrapper {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+    padding: 24px;
+}
+.faq-item {
+    border-bottom: 1px solid var(--border-light);
+}
+.faq-item:last-child {
+    border-bottom: none;
+}
+.faq-question {
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: right;
+    padding: 18px 0;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+.faq-question:hover {
+    color: var(--primary);
+}
+.faq-question i {
+    font-size: 1rem;
+    color: var(--text-muted);
+    transition: transform 0.3s ease, color var(--transition-fast);
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+.faq-question[aria-expanded="true"] i {
+    transform: rotate(180deg);
+    color: var(--primary);
+}
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    padding: 0 20px;
+}
+.faq-answer.show {
+    max-height: 500px;
+    padding-bottom: 18px;
+}
+.faq-answer p {
+    color: var(--text-secondary);
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* پیام عدم وجود نتیجه */
+#noFaqResult i {
+    opacity: 0.5;
+}
+
+/* ریسپانسیو */
+@media (max-width: 767.98px) {
+    .page-title {
+        font-size: 2rem;
+    }
+    .faq-search-box .form-control {
+        height: 50px;
+    }
+    .faq-accordion-wrapper {
+        padding: 16px;
+    }
+}

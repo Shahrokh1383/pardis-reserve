@@ -1,0 +1,208 @@
+/* ============================================
+   dashboard.css - داشبورد کاربری
+   پردیس رزرو - Pardis Reserve
+   ============================================ */
+
+.dashboard-section {
+    padding-top: 80px;
+    min-height: 100vh;
+    background: var(--bg-body);
+}
+
+/* Sidebar */
+.dashboard-sidebar {
+    background: var(--white);
+    border-left: 1px solid var(--border-light);
+    padding: 30px 0;
+    min-height: 100vh;
+    box-shadow: var(--shadow-sm);
+}
+.sidebar-header {
+    text-align: center;
+    padding: 0 20px 30px;
+    border-bottom: 1px solid var(--border-light);
+    margin-bottom: 20px;
+}
+.sidebar-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-light);
+    margin-bottom: 12px;
+}
+.sidebar-email {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+.sidebar-nav .nav-link {
+    color: var(--text-secondary);
+    font-weight: 600;
+    padding: 12px 24px;
+    margin: 4px 12px;
+    border-radius: var(--border-radius-sm);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all var(--transition-fast);
+}
+.sidebar-nav .nav-link i {
+    width: 20px;
+    text-align: center;
+}
+.sidebar-nav .nav-link.active,
+.sidebar-nav .nav-link:hover {
+    background: rgba(var(--primary-rgb), 0.08);
+    color: var(--primary);
+}
+
+/* محتوای اصلی */
+.dashboard-content {
+    padding: 30px 24px;
+}
+.content-section {
+    display: none;
+}
+.content-section.active {
+    display: block;
+}
+.section-heading {
+    font-weight: 800;
+    margin-bottom: 24px;
+    color: var(--dark);
+}
+
+/* کارت‌های آمار */
+.dash-stat-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    padding: 24px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+    transition: transform 0.3s;
+}
+.dash-stat-card:hover {
+    transform: translateY(-5px);
+}
+.dash-stat-card i {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+.dash-stat-card .stat-number {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--dark);
+    display: block;
+}
+.dash-stat-card .stat-label {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* فیلترهای رزرو */
+.booking-filters .btn-filter-booking {
+    margin: 0 4px;
+}
+
+/* کارت رزرو */
+.booking-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    padding: 20px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border-light);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    transition: box-shadow 0.3s;
+}
+.booking-card:hover {
+    box-shadow: var(--shadow-md);
+}
+.booking-info h5 {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.booking-info p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+.booking-status {
+    font-weight: 700;
+    padding: 4px 16px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+}
+.status-upcoming { background: var(--info-light); color: #fff; }
+.status-active { background: var(--success-light); color: #fff; }
+.status-past { background: var(--gray); color: #fff; }
+
+.btn-review {
+    background: var(--secondary);
+    color: var(--dark);
+    border: none;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: all 0.3s;
+}
+.btn-review:hover {
+    background: var(--secondary-dark);
+    color: #fff;
+}
+
+/* نظرات */
+.review-item {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border-light);
+}
+
+/* کد تخفیف */
+.discount-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 16px;
+    border: 1px dashed var(--primary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.discount-code {
+    font-family: monospace;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+/* پروفایل */
+.profile-card {
+    border-radius: var(--border-radius-lg);
+}
+
+/* ریسپانسیو */
+@media (max-width: 991.98px) {
+    .dashboard-sidebar {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 280px;
+        z-index: 1050;
+        height: 100vh;
+        overflow-y: auto;
+    }
+    .dashboard-sidebar.show {
+        display: block;
+    }
+    .dashboard-content {
+        padding: 20px 12px;
+    }
+}

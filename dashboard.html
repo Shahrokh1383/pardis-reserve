@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داشبورد کاربری | پردیس رزرو</title>
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="assets/FontAwesome/css/all.css">
+    <link rel="stylesheet" href="assets/css/app.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+    <!-- Header-->
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar navbar-expand-lg" aria-label="ناوبری اصلی">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <div class="brand-icon"><i class="fa-solid fa-hotel"></i></div>
+                    <div class="brand-text">
+                        <span class="brand-title">پردیس رزرو</span>
+                        <span class="brand-subtitle">Pardis Reserve</span>
+                    </div>
+                </a>
+
+                <!-- Notification Bell (مثل index.html) -->
+                <div class="notification-bell-wrapper">
+                    <button class="btn-notification" id="notificationBell" aria-label="اعلان‌ها">
+                        <i class="fa-solid fa-bell"></i>
+                        <span class="notification-badge">۳</span>
+                    </button>
+                    <div class="notification-dropdown" id="notificationDropdown">
+                        <div class="notification-header">
+                            <h6>اعلان‌ها</h6>
+                            <button class="btn-mark-read">خواندن همه</button>
+                        </div>
+                        <div class="notification-body">
+                            <a href="#" class="notification-item unread">
+                                <div class="notification-icon bg-info"><i class="fa-solid fa-calendar-check"></i></div>
+                                <div class="notification-content"><p>رزرو شما تأیید شد</p><span>۵ دقیقه پیش</span></div>
+                            </a>
+                            <a href="#" class="notification-item unread">
+                                <div class="notification-icon bg-success"><i class="fa-solid fa-tag"></i></div>
+                                <div class="notification-content"><p>تخفیف ۲۰٪ آخر هفته</p><span>۱ ساعت پیش</span></div>
+                            </a>
+                            <a href="#" class="notification-item">
+                                <div class="notification-icon bg-warning"><i class="fa-solid fa-star"></i></div>
+                                <div class="notification-content"><p>نظرتان را ثبت کنید</p><span>دیروز</span></div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamburger Menu Button -->
+                <button class="hamburger-menu" type="button" id="hamburgerBtn" aria-label="منو" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+
+                <!-- Nav Links + Profile (desktop & mobile) -->
+                <div class="navbar-collapse" id="mainNavbar">
+                    <!-- پروفایل موبایل: فقط در موبایل و به‌عنوان اولین آیتم منوی همبرگری -->
+                    <div class="d-lg-none mobile-profile-section mb-3">
+                        <div class="dropdown">
+                            <button class="btn btn-user-profile dropdown-toggle" type="button" id="mobileUserMenu" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="https://i.pravatar.cc/40?img=68" alt="کاربر" class="user-avatar">
+                                <span>کاربر عزیز</span>
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="mobileUserMenu">
+                                <li><a class="dropdown-item" href="dashboard.html"><i class="fa-solid fa-gauge-high"></i> داشبورد</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i> خروج</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">خانه</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rooms.html">اتاق‌ها</a></li>
+                        <li class="nav-item"><a class="nav-link" href="suites.html">سوئیت ها</a></li>
+                        <li class="nav-item"><a class="nav-link" href="facilities.html">امکانات</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">درباره ما</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">تماس با ما</a></li>
+                    </ul>
+
+                    <!-- پروفایل دسکتاپ: فقط در دسکتاپ نمایش داده شود -->
+                    <div class="navbar-actions d-none d-lg-flex">
+                        <div class="dropdown">
+                            <button class="btn btn-user-profile dropdown-toggle" type="button" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="https://i.pravatar.cc/40?img=68" alt="کاربر" class="user-avatar">
+                                <span>کاربر عزیز</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
+                                <li><a class="dropdown-item" href="dashboard.html"><i class="fa-solid fa-gauge-high"></i> داشبورد</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i> خروج</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="dashboard-section">
+            <div class="container-fluid">
+                <div class="row">
+                    <!-- Sidebar-->
+                    <aside class="col-lg-3 col-xl-2 dashboard-sidebar" id="dashboardSidebar">
+                        <div class="sidebar-header">
+                            <img src="https://i.pravatar.cc/80?img=68" alt="کاربر" class="sidebar-avatar">
+                            <h5>کاربر عزیز</h5>
+                            <span class="sidebar-email">user@example.com</span>
+                        </div>
+                        <ul class="nav flex-column sidebar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" data-section="overview"><i class="fa-solid fa-gauge-high"></i> پیشخوان</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-section="bookings"><i class="fa-solid fa-calendar-check"></i> رزروهای من</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-section="reviews"><i class="fa-solid fa-star"></i> نظرات من</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-section="discounts"><i class="fa-solid fa-ticket"></i> کدهای تخفیف</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-section="profile"><i class="fa-solid fa-user"></i> پروفایل</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i> خروج</a>
+                            </li>
+                        </ul>
+                    </aside>
+
+                    <!-- Main Content-->
+                    <div class="col-lg-9 col-xl-10 dashboard-content">
+                        <!-- Overview -->
+                        <div class="content-section active" id="section-overview">
+                            <h3 class="section-heading">پیشخوان</h3>
+                            <div class="row g-4">
+                                <div class="col-md-4">
+                                    <div class="dash-stat-card">
+                                        <i class="fa-solid fa-calendar-check"></i>
+                                        <span class="stat-number" id="activeBookingsCount">0</span>
+                                        <span class="stat-label">رزرو فعال</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="dash-stat-card">
+                                        <i class="fa-solid fa-clock-rotate-left"></i>
+                                        <span class="stat-number" id="pastBookingsCount">0</span>
+                                        <span class="stat-label">اقامت گذشته</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="dash-stat-card">
+                                        <i class="fa-solid fa-ticket"></i>
+                                        <span class="stat-number" id="discountCodesCount">0</span>
+                                        <span class="stat-label">کد تخفیف فعال</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mt-4">
+                                <div class="col-12">
+                                    <div class="card overview-chart-card">
+                                        <div class="card-body">
+                                            <h5>رزروهای آینده</h5>
+                                            <div id="upcomingBookingsList" class="list-group list-group-flush"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bookings -->
+                        <div class="content-section" id="section-bookings">
+                            <h3 class="section-heading">رزروهای من</h3>
+                            <div class="booking-filters mb-4">
+                                <button class="btn btn-outline-primary btn-filter-booking active" data-status="all">همه</button>
+                                <button class="btn btn-outline-primary btn-filter-booking" data-status="upcoming">آینده</button>
+                                <button class="btn btn-outline-primary btn-filter-booking" data-status="active">فعال</button>
+                                <button class="btn btn-outline-primary btn-filter-booking" data-status="past">گذشته</button>
+                            </div>
+                            <div id="bookingsContainer"></div>
+                        </div>
+
+                        <!-- Reviews -->
+                        <div class="content-section" id="section-reviews">
+                            <h3 class="section-heading">نظرات ثبت‌شده</h3>
+                            <div id="reviewsContainer"></div>
+                        </div>
+
+                        <!-- Discounts -->
+                        <div class="content-section" id="section-discounts">
+                            <h3 class="section-heading">کدهای تخفیف شما</h3>
+                            <div id="discountsContainer"></div>
+                        </div>
+
+                        <!-- Profile -->
+                        <div class="content-section" id="section-profile">
+                            <h3 class="section-heading">اطلاعات کاربری</h3>
+                            <div class="card profile-card">
+                                <div class="card-body">
+                                    <form id="profileForm">
+                                        <div class="row g-3">
+                                            <div class="col-md-6">
+                                                <label class="form-label">نام</label>
+                                                <input type="text" class="form-control" value="کاربر" disabled>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label class="form-label">نام خانوادگی</label>
+                                                <input type="text" class="form-control" value="عزیز" disabled>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label class="form-label">ایمیل</label>
+                                                <input type="email" class="form-control" value="user@example.com" disabled>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label class="form-label">شماره موبایل</label>
+                                                <input type="tel" class="form-control" value="09123456789" disabled>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="brand-icon"><i class="fa-solid fa-hotel"></i></div>
+                        <div class="brand-text"><span class="brand-title">پردیس رزرو</span></div>
+                    </div>
+                    <p class="footer-desc">پردیس رزرو، سامانه هوشمند رزرو هتل پردیس با بهترین قیمت و خدمات بی‌نظیر. تجربه‌ای لوکس در انتظار شماست.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="اینستاگرام"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="تلگرام"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="واتساپ"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" aria-label="توییتر"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">دسترسی سریع</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="rooms.html">اتاق‌ها</a></li>
+                        <li><a href="suites.html">سوئیت</a></li>
+                        <li><a href="facilities.html">امکانات</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">اطلاعات</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="terms.html">قوانین</a></li>
+                        <li><a href="faq.html">سوالات متداول</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-heading">تماس با ما</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> تهران، خیابان ولیعصر، هتل پردیس</li>
+                        <li><i class="fa-solid fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@pardisreserve.ir</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ۲۰۲۶ تمامی حقوق محفوظ است</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="بازگشت به بالا">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

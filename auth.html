@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود / ثبت‌نام | پردیس رزرو</title>
+    <meta name="description" content="ورود یا ثبت‌نام در پردیس رزرو برای رزرو سریع‌تر و تخفیف‌های ویژه.">
+    
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="assets/FontAwesome/css/all.css">
+    <link rel="stylesheet" href="assets/css/app.css">
+    <link rel="stylesheet" href="assets/css/auth.css">
+    <link rel="stylesheet" href="assets/css/auth-split.css">
+</head>
+<body class="auth-body auth-split-body">
+    <!-- پس‌زمینه دایره‌ای -->
+    <div class="auth-background">
+        <div class="auth-bg-circle circle-1"></div>
+        <div class="auth-bg-circle circle-2"></div>
+        <div class="auth-bg-circle circle-3"></div>
+    </div>
+
+    <div class="auth-split-container" id="splitContainer">
+        <!-- ========== پنل سمت راست ========== -->
+        <div class="auth-panel form-panel bg-white border-left-separator" id="formPanel">
+            <div class="panel-content-wrapper">
+                <!-- فرم لاگین -->
+                <div class="panel-content" id="loginFormContent">
+                    
+                    <form id="loginForm" class="auth-form">
+                        <div class="mb-4">
+                            <label for="loginEmail" class="form-label">ایمیل یا شماره موبایل</label>
+                            <input type="text" class="form-control" id="loginEmail" placeholder="example@mail.com یا ۰۹۱۲..." required>
+                        </div>
+                        <div class="mb-4 password-field-wrapper">
+                            <label for="loginPassword" class="form-label">رمز عبور</label>
+                            <div class="input-icon-group">
+                                <input type="password" class="form-control" id="loginPassword" placeholder="••••••••" required>
+                                <button type="button" class="toggle-password-btn" tabindex="-1">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="rememberMe">
+                                <label class="form-check-label" for="rememberMe">مرا به خاطر بسپار</label>
+                            </div>
+                            <a href="forgotpassword.html" class="forgot-link">رمز عبور را فراموش کردید؟</a>
+                        </div>
+                        <button type="submit" class="btn btn-auth-primary w-100">
+                            ورود به حساب
+                        </button>
+                    </form>
+                    
+                    <div class="auth-separator"><span>یا</span></div>
+                    
+                    <div class="social-login">
+                        <button class="btn btn-social"><i class="fa-brands fa-google"></i></button>
+                        <button class="btn btn-social"><i class="fa-brands fa-facebook"></i></button>
+                        <button class="btn btn-social"><i class="fa-brands fa-apple"></i></button>
+                    </div>
+                    
+                    <p class="auth-switch" style="color:#333;">
+                        حساب کاربری ندارید؟ <a href="#" id="goToSignupBtn">ثبت‌نام کنید</a>
+                    </p>
+                </div>
+
+                <!-- متن خوش‌آمدگویی ثبت‌نام -->
+                <div class="panel-content" id="signupWelcomeContent">
+                    <h2>به پردیس رزرو بپیوندید</h2>
+                    <p>
+                        با ساخت حساب کاربری در پردیس رزرو، از تخفیف‌های ویژه اولین رزرو بهره‌مند شوید و تجربه‌ای سریع‌تر و هوشمندانه‌تر در رزرو هتل داشته باشید.
+                    </p>
+                    <button class="panel-toggle-btn" id="goToSignupFormBtn">ثبت‌نام کنید</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== پنل سمت چپ ========== -->
+        <div class="auth-panel info-panel bg-transparent" id="infoPanel">
+            <div class="panel-content-wrapper">
+                <!-- متن خوش‌آمدگویی ورود -->
+                <div class="panel-content" id="loginWelcomeContent">
+                    <h2>خوش آمدید!</h2>
+                    <p>
+                        از اینکه دوباره شما را می‌بینیم خوشحالیم. با ورود به حساب خود، به رزروهای قبلی، تخفیف‌های اختصاصی و امکانات ویژه دسترسی خواهید داشت.
+                    </p>
+                    <button class="panel-toggle-btn" id="goToLoginFormBtn">وارد شوید</button>
+                </div>
+
+                <!-- فرم ثبت‌نام -->
+                <div class="panel-content" id="signupFormContent">
+                    
+                    <form id="signupForm" class="auth-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="firstName" class="form-label">نام</label>
+                                <input type="text" class="form-control" id="firstName" placeholder="مثال: علی" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="lastName" class="form-label">نام خانوادگی</label>
+                                <input type="text" class="form-control" id="lastName" placeholder="محمدی" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signupEmail" class="form-label">ایمیل</label>
+                            <input type="email" class="form-control" id="signupEmail" placeholder="example@mail.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signupPhone" class="form-label">شماره موبایل</label>
+                            <input type="tel" class="form-control" id="signupPhone" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required>
+                        </div>
+                        <div class="mb-3 password-field-wrapper">
+                            <label for="signupPassword" class="form-label">رمز عبور</label>
+                            <div class="input-icon-group">
+                                <input type="password" class="form-control" id="signupPassword" placeholder="حداقل ۸ کاراکتر" required>
+                                <button type="button" class="toggle-password-btn" tabindex="-1">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="password-strength-meter mt-2" id="strengthMeter">
+                                <div class="strength-bar" id="strengthBar"></div>
+                                <span class="strength-text" id="strengthText"></span>
+                            </div>
+                        </div>
+                        <div class="mb-3 password-field-wrapper">
+                            <label for="signupConfirmPassword" class="form-label">تکرار رمز عبور</label>
+                            <div class="input-icon-group">
+                                <input type="password" class="form-control" id="signupConfirmPassword" placeholder="تکرار رمز عبور" required>
+                                <button type="button" class="toggle-password-btn" tabindex="-1">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                            <label class="form-check-label" for="agreeTerms">
+                                با <a href="#" class="terms-link">قوانین و مقررات</a> پردیس رزرو موافقم
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-auth-primary w-100">ایجاد حساب</button>
+                    </form>
+                    
+                    <div class="auth-separator"><span>یا</span></div>
+                    <div class="social-login">
+                        <button class="btn btn-social"><i class="fa-brands fa-google"></i></button>
+                        <button class="btn btn-social"><i class="fa-brands fa-facebook"></i></button>
+                        <button class="btn btn-social"><i class="fa-brands fa-apple"></i></button>
+                    </div>
+                    
+                    <p class="auth-switch" style="color:#333;">
+                        حساب دارید؟ <a href="#" id="goToLoginBtn">وارد شوید</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+/* ============================================
+   auth-split.css  نسخهٔ ۲ – بازنویسی کامل رسپانسیو
+   پردیس رزرو - Pardis Reserve
+   راه‌حل مشکلات اندازه و واکنش‌گرایی فرم‌ها
+   ============================================ */
+
+/* ----- پایه بدنه ----- */
+body.auth-body.auth-split-body {
+    display: block;
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    height: 100vh;
+    height: 100dvh;                    /* واحد پویا برای موبایل */
+    overflow-x: hidden;
+    overflow-y: hidden;                /* فقط دسکتاپ اسکرول نمی‌خواهد */
+}
+
+/* کانتینر اسپلیت */
+.auth-split-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+/* ----- پنل‌ها ----- */
+.auth-panel {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 100%;
+    /* اجازهٔ اسکرول داخلی در صورت نیاز */
+    overflow-x: hidden;
+    overflow-y: auto;                 /* اگر فرم بلندتر از پنل بود اسکرول شود */
+    transition: background 0.6s ease, border-color 0.6s ease;
+}
+
+/* پس‌زمینهٔ شیشه‌ای */
+.auth-panel.bg-white {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+/* پس‌زمینهٔ شفاف */
+.auth-panel.bg-transparent {
+    background: transparent;
+}
+
+/* خط جداکننده در دسکتاپ */
+.auth-panel.border-left-separator {
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+.auth-panel.border-right-separator {
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ----- محتوای داخلی پنل ----- */
+.panel-content-wrapper {
+    width: 100%;
+    max-width: clamp(300px, 38vw, 440px);  /* بین ۳۰۰ تا ۴۴۰ پیکسل بسته به عرض صفحه */
+    padding: clamp(16px, 3vw, 32px) clamp(12px, 2.5vw, 28px);
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* عناوین */
+.panel-content-wrapper h2 {
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: clamp(0.5rem, 1.5vh, 1rem);
+    font-size: clamp(1.4rem, 2.8vw, 1.8rem);
+    line-height: 1.3;
+}
+
+.panel-content-wrapper p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: clamp(0.85rem, 1.5vw, 1rem);
+    line-height: 1.7;
+    margin-bottom: clamp(1rem, 2vh, 1.5rem);
+}
+
+/* ----- فشرده‌سازی فیلدهای فرم ----- */
+.auth-form .form-label {
+    font-weight: 600;
+    font-size: clamp(0.75rem, 1.4vw, 0.85rem);
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+}
+
+.auth-form .form-control {
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    padding: clamp(8px, 1.2vh, 10px) clamp(8px, 1.5vw, 12px);
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    font-family: var(--font-primary);
+    transition: all var(--transition-fast);
+}
+
+/* کاهش فاصلهٔ بین فیلدها */
+.auth-form .mb-4,
+.auth-form .mb-3 {
+    margin-bottom: 0.65rem !important;
+}
+
+.auth-form .row.g-3 {
+    --bs-gutter-y: 0.5rem;
+}
+
+/* چک‌باکس و لینک فراموشی */
+.auth-form .form-check {
+    margin-bottom: 0.5rem;
+    font-size: 0.85rem;
+}
+
+.forgot-link {
+    font-size: 0.8rem;
+}
+
+/* دکمه اصلی ورود/ثبت‌نام */
+.btn-auth-primary {
+    padding: clamp(10px, 1.5vh, 12px) 0;
+    font-size: clamp(0.9rem, 1.6vw, 0.95rem);
+    font-weight: 700;
+}
+
+/* جداکننده "یا" */
+.auth-separator {
+    margin: clamp(12px, 1.8vh, 16px) 0;
+    font-size: 0.8rem;
+}
+
+/* دکمه‌های شبکه‌های اجتماعی */
+.social-login {
+    margin-bottom: 12px;
+    gap: clamp(8px, 1.2vw, 10px);
+}
+
+.btn-social {
+    width: clamp(36px, 5vw, 40px);
+    height: clamp(36px, 5vw, 40px);
+    font-size: 1rem;
+}
+
+/* لینک تعویض فرم */
+.auth-switch {
+    margin: 0;
+    font-size: clamp(0.75rem, 1.3vw, 0.85rem);
+}
+
+/* آیکون چشم */
+.input-icon-group .form-control {
+    padding-right: 40px;             /* فضا برای آیکون */
+}
+
+.toggle-password-btn {
+    left: 8px;
+    font-size: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* نوار قدرت رمز */
+.password-strength-meter {
+    margin-top: 6px !important;
+}
+
+/* دکمهٔ جابه‌جایی داخل پنل شفاف */
+.panel-toggle-btn {
+    background: none;
+    border: 2px solid currentColor;
+    color: inherit;
+    padding: clamp(8px, 1.5vh, 10px) clamp(20px, 4vw, 28px);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: clamp(0.85rem, 1.4vw, 0.95rem);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: clamp(12px, 2vh, 16px);
+}
+
+.panel-toggle-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ----- انیمیشن‌های جابه‌جایی (بدون تغییر) ----- */
+.panel-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transform: translateX(50px);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.6s ease;
+    pointer-events: none;
+}
+
+.panel-content.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+    position: relative;
+}
+
+.panel-content.animate-out-left {
+    opacity: 0;
+    transform: translateX(-50px);
+}
+
+.panel-content.animate-in-right {
+    opacity: 0;
+    transform: translateX(50px);
+}
+
+/* =============================================
+   ریسپانسیو (واکنش‌گرایی کامل)
+   ============================================= */
+
+/* ----- تبلت افقی و صفحات کوچک‌تر (≤۹۹۲px) ----- */
+@media (max-width: 992px) {
+    .panel-content-wrapper {
+        max-width: 400px;
+        padding: clamp(16px, 4vw, 28px);
+    }
+
+    .panel-content-wrapper h2 {
+        font-size: 1.6rem;
+    }
+}
+
+/* ----- موبایل و تبلت عمودی (≤۷۶۸px) ← نقطهٔ بحرانی خواسته‌شده ----- */
+@media (max-width: 768px) {
+    body.auth-body.auth-split-body {
+        overflow-y: auto;                /* اجازهٔ اسکرول کل صفحه */
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+    .auth-split-container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+    .auth-panel {
+        flex: 0 0 auto;
+        width: 100%;
+        min-height: 50vh;               /* هر پنل حداقل نیمی از صفحه */
+        height: auto;                   /* ارتفاع محتوامحور */
+        overflow-y: visible;           /* اجازهٔ اسکرول توسط body */
+        align-items: flex-start;        /* چسبیدن به بالا برای شروع اسکرول */
+        padding-top: 5vh;
+        padding-bottom: 5vh;
+    }
+
+    /* حذف خطوط عمودی */
+    .auth-panel.border-left-separator,
+    .auth-panel.border-right-separator {
+        border-left: none !important;
+        border-right: none !important;
+    }
+
+    /* خط افقی جداکننده فقط برای پنل پایینی (پنل حاوی فرم، که bg-white دارد) */
+    .auth-panel.bg-white {
+        border-top: 1px solid rgba(255, 255, 255, 0.25) !important;
+        border-left: none !important;
+        border-right: none !important;
+    }
+
+    .panel-content-wrapper {
+        position: relative;
+        max-width: 100%;
+        padding: 20px 16px;
+    }
+
+    .panel-content-wrapper h2 {
+        font-size: clamp(1.3rem, 5vw, 1.6rem);
+    }
+
+    .panel-content-wrapper p {
+        font-size: 0.9rem;
+    }
+
+    .auth-form .form-control {
+        padding: 10px 12px;
+    }
+
+    .btn-auth-primary {
+        padding: 12px;
+    }
+
+    /* دکمه‌های شبکه‌های اجتماعی کمی بزرگ‌تر برای لمس */
+    .btn-social {
+        width: 44px;
+        height: 44px;
+    }
+
+    /* تنظیم چک‌باکس و لینک */
+    .d-flex.justify-content-between.align-items-center {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .info-panel {
+        order: -1;
+    }
+}
+
+/* ----- موبایل کوچک (≤۵۷۶px) بهبود بیشتر ----- */
+@media (max-width: 576px) {
+    .auth-panel {
+        padding-top: 4vh;
+        padding-bottom: 4vh;
+        min-height: 55vh;              /* فضای بیشتر برای فرم */
+    }
+
+    .panel-content-wrapper {
+        padding: 16px 12px;
+    }
+
+    .auth-form .row.g-3 {
+        margin-left: -4px;
+        margin-right: -4px;
+    }
+
+    .auth-form .row.g-3 > [class*='col-'] {
+        padding-left: 4px;
+        padding-right: 4px;
+    }
+
+    .auth-form .form-label {
+        font-size: 0.8rem;
+    }
+
+    .panel-content-wrapper h2 {
+        font-size: 1.4rem;
+    }
+
+    .forgot-link {
+        font-size: 0.75rem;
+    }
+}

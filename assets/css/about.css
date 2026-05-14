@@ -1,0 +1,359 @@
+/* ============================================
+   about.css - استایل‌های صفحه درباره ما
+   پردیس رزرو - Pardis Reserve
+   ============================================ */
+
+/* === هدر صفحه === */
+.page-header-section {
+    position: relative;
+    padding: 140px 0 80px;
+    overflow: hidden;
+}
+
+.page-header-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.page-header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(29, 69, 98, 0.85), rgba(42, 92, 130, 0.8));
+    z-index: 1;
+}
+
+.page-header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--white);
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 16px;
+    gap: 8px;
+}
+
+.breadcrumb-item {
+    font-size: 0.9rem;
+}
+
+.breadcrumb-item a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    color: var(--secondary);
+}
+
+.breadcrumb-item.active {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "\f054";
+    font-family: "Font Awesome 6 Pro";
+    font-weight: 900;
+    color: rgba(255,255,255,0.5);
+    margin-left: 8px;
+    margin-right: 4px;
+    font-size: 0.7rem;
+}
+
+.page-title {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.85);
+}
+
+/* === داستان ما === */
+.story-image-wrapper {
+    position: relative;
+    border-radius: var(--border-radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.story-image-wrapper img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.story-experience-badge {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 16px 20px;
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+}
+
+.years {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--primary);
+    line-height: 1;
+}
+
+.text {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.story-text {
+    color: var(--text-secondary);
+    line-height: 1.9;
+    margin-bottom: 1rem;
+}
+
+.story-signature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-light);
+}
+
+.story-signature img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-light);
+}
+
+.story-signature strong {
+    display: block;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.story-signature span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* === ماموریت، چشم‌انداز، ارزش‌ها === */
+.mission-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    padding: 32px 24px;
+    text-align: center;
+    border: 1px solid var(--border-light);
+    transition: all var(--transition-normal);
+    height: 100%;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: transparent;
+}
+
+.mission-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: var(--border-radius);
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.6rem;
+}
+
+.mission-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* === کارت‌های ارزش === */
+.value-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    padding: 28px 20px;
+    text-align: center;
+    border: 1px solid var(--border-light);
+    transition: all var(--transition-normal);
+    height: 100%;
+}
+
+.value-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-light);
+}
+
+.value-card i {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 16px;
+}
+
+.value-card h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* === تیم === */
+.team-member {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    transition: all var(--transition-normal);
+    text-align: center;
+}
+
+.team-member:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.team-avatar-wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1/1;
+}
+
+.team-avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team-social-links {
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+}
+
+.team-member:hover .team-social-links {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.team-social-links a {
+    width: 36px;
+    height: 36px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 0.9rem;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-fast);
+}
+
+.team-social-links a:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.team-info {
+    padding: 20px 16px;
+}
+
+.team-info h5 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.team-info span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* === دستاوردها === */
+.achievement-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    padding: 32px 16px;
+    border: 1px solid var(--border-light);
+    transition: all var(--transition-normal);
+}
+
+.achievement-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.achievement-card i {
+    font-size: 2rem;
+    color: var(--secondary);
+    margin-bottom: 12px;
+}
+
+.achievement-number {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--primary-dark);
+}
+
+.achievement-label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* === ریسپانسیو === */
+@media (max-width: 767.98px) {
+    .page-title {
+        font-size: 2rem;
+    }
+    .story-image-wrapper img {
+        height: 300px;
+    }
+}

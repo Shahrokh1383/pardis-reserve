@@ -1,0 +1,387 @@
+/* ============================================
+   room-detail.css - استایل‌های صفحه جزئیات اتاق و سوئیت
+   پردیس رزرو - Pardis Reserve
+   ============================================ */
+
+/* === Carousel Hero === */
+.room-hero-carousel {
+    position: relative;
+    height: 70vh;
+    min-height: 420px;
+    max-height: 600px;
+    overflow: hidden;
+    border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+    margin-bottom: 32px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.carousel,
+.carousel-inner,
+.carousel-item {
+    height: 100%;
+}
+
+/* افکت Fade برای کاروسل */
+.carousel-fade .carousel-item {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.carousel-fade .carousel-item.active {
+    position: relative;
+    opacity: 1;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+    background: var(--primary-dark);
+}
+
+.carousel-item img:hover {
+    transform: scale(1.01);
+}
+
+/* Overlay */
+.carousel-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to top, rgba(29,69,98,0.5) 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* کنترل‌های Carousel */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 54px;
+    height: 54px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: all 0.4s ease;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,0.25);
+}
+
+.room-hero-carousel:hover .carousel-control-prev,
+.room-hero-carousel:hover .carousel-control-next {
+    opacity: 1;
+}
+
+.carousel-control-prev {
+    left: auto;
+    right: 20px;
+}
+
+.carousel-control-next {
+    right: auto;
+    left: 20px;
+}
+
+.carousel-control-prev i,
+.carousel-control-next i {
+    font-size: 1.6rem;
+    color: white;
+    filter: drop-shadow(0 2px 5px rgba(0,0,0,0.4));
+    transition: transform 0.3s ease;
+}
+
+.carousel-control-prev:hover i {
+    transform: translateX(-3px);
+}
+
+.carousel-control-next:hover i {
+    transform: translateX(3px);
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background: rgba(255,255,255,0.35);
+    border-color: rgba(255,255,255,0.5);
+}
+
+/* نشانگرهای پایین */
+.carousel-indicators {
+    margin-bottom: 20px;
+    z-index: 10;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.5);
+    border: 2px solid transparent;
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.carousel-indicators .active {
+    background: #fff;
+    transform: scale(1.3);
+    border-color: var(--primary);
+    box-shadow: 0 0 8px rgba(var(--primary-rgb), 0.6);
+}
+
+/* === Lightbox Modal === */
+.lightbox-modal .modal-dialog {
+    max-width: 90vw;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox-modal .modal-content {
+    background: transparent;
+    border: none;
+    max-height: 90vh;
+}
+
+.lightbox-modal .modal-body {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.lightbox-modal .modal-body img {
+    max-width: 100%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-xl);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s;
+    z-index: 10;
+}
+
+.lightbox-close:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+/* === اطلاعات اصلی (همان طراحی قبلی) === */
+.room-detail-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.room-title-group .room-type-badge {
+    background: rgba(var(--primary-rgb), 0.1);
+    color: var(--primary);
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.room-title-group h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.room-meta {
+    display: flex;
+    gap: 20px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.room-meta span i {
+    color: var(--primary);
+    margin-left: 4px;
+}
+
+.price-card {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: 20px 24px;
+    border-radius: var(--border-radius-lg);
+    text-align: center;
+    min-width: 180px;
+}
+
+.price-value-large {
+    font-size: 2rem;
+    font-weight: 900;
+    display: block;
+}
+
+.price-unit {
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+
+.rating-badge {
+    background: var(--secondary);
+    color: var(--dark);
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-weight: 700;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+/* بخش‌های محتوا */
+.detail-section-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    position: relative;
+    padding-right: 16px;
+}
+
+.detail-section-title::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 24px;
+    background: var(--primary);
+    border-radius: 4px;
+}
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.amenity-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--light);
+    padding: 12px 16px;
+    border-radius: var(--border-radius-sm);
+    font-size: 0.9rem;
+    border: 1px solid var(--border-light);
+}
+
+.amenity-item i {
+    color: var(--primary);
+    width: 24px;
+    text-align: center;
+}
+
+/* کارت رزرو */
+.booking-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    position: sticky;
+    top: 100px;
+}
+
+.booking-card .form-label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.booking-card .form-control,
+.booking-card .form-select {
+    border-radius: var(--border-radius-sm);
+    border: 2px solid var(--border-color);
+    padding: 10px 16px;
+    font-family: var(--font-primary);
+}
+
+.btn-book-now {
+    background: var(--primary);
+    border: none;
+    color: white;
+    padding: 14px;
+    font-weight: 700;
+    border-radius: var(--border-radius-sm);
+    transition: all var(--transition-fast);
+    box-shadow: 0 4px 15px rgba(var(--primary-rgb), 0.3);
+}
+
+.btn-book-now:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(var(--primary-rgb), 0.4);
+}
+
+/* اتاق‌های مشابه */
+.similar-rooms-section .rooms-grid {
+    margin-top: 0;
+}
+
+/* واکنش‌گرایی */
+@media (max-width: 991.98px) {
+    .room-hero-carousel {
+        height: 55vh;
+        min-height: 350px;
+    }
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 44px;
+        height: 44px;
+    }
+    .carousel-control-prev i,
+    .carousel-control-next i {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .room-hero-carousel {
+        height: 45vh;
+        min-height: 280px;
+        border-radius: 0 0 20px 20px;
+    }
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 38px;
+        height: 38px;
+    }
+}

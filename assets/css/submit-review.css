@@ -1,0 +1,33 @@
+.review-page {
+    padding-top: 100px;
+    min-height: 80vh;
+    background: var(--bg-body);
+}
+.review-card {
+    background: var(--white);
+    border-radius: var(--border-radius-xl);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 40px;
+}
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+.star-rating span {
+    color: var(--gray);
+    margin: 0 2px;
+    transition: color 0.2s;
+}
+.star-rating span:hover i,
+.star-rating span:hover ~ span i,
+.star-rating span.active i {
+    color: var(--secondary);
+    font-weight: 900;
+}
+.star-rating span i.fa-solid {
+    color: var(--secondary);
+}

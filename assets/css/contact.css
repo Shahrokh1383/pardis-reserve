@@ -1,0 +1,343 @@
+/* ============================================
+   contact.css - استایل‌های صفحه تماس با ما
+   پردیس رزرو - Pardis Reserve
+   ============================================ */
+
+/* === هدر صفحه === */
+.page-header-section {
+    position: relative;
+    padding: 140px 0 80px;
+    overflow: hidden;
+}
+
+.page-header-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.page-header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(29, 69, 98, 0.85), rgba(42, 92, 130, 0.8));
+    z-index: 1;
+}
+
+.page-header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--white);
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 16px;
+    gap: 8px;
+}
+
+.breadcrumb-item {
+    font-size: 0.9rem;
+}
+
+.breadcrumb-item a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    color: var(--secondary);
+}
+
+.breadcrumb-item.active {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "\f054";
+    font-family: "Font Awesome 6 Pro";
+    font-weight: 900;
+    color: rgba(255,255,255,0.5);
+    margin-left: 8px;
+    margin-right: 4px;
+    font-size: 0.7rem;
+}
+
+.page-title {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.85);
+}
+
+/* === اطلاعات تماس === */
+.contact-info-wrapper {
+    background: var(--white);
+    border-radius: var(--border-radius-xl);
+    padding: 40px 32px;
+    box-shadow: var(--shadow-md);
+    height: 100%;
+    border: 1px solid var(--border-light);
+}
+
+.info-items {
+    margin-top: 32px;
+}
+
+.info-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.info-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(var(--primary-rgb), 0.08);
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    transition: all var(--transition-fast);
+}
+
+.info-item:hover .info-icon {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.info-content h5 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.info-content p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.info-content a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.info-content a:hover {
+    color: var(--primary);
+}
+
+.contact-social {
+    margin-top: 36px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.contact-social span {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--dark);
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    background: var(--light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    transition: all var(--transition-fast);
+}
+
+.social-links a:hover {
+    background: var(--primary);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* === فرم تماس === */
+.contact-form-wrapper {
+    background: var(--white);
+    border-radius: var(--border-radius-xl);
+    padding: 40px 32px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
+    height: 100%;
+}
+
+.form-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    font-size: 0.95rem;
+}
+
+.contact-form .form-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    font-family: var(--font-primary);
+    transition: all var(--transition-fast);
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.1);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-submit-contact {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    color: var(--white);
+    border: none;
+    padding: 14px 36px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all var(--transition-normal);
+    box-shadow: 0 8px 25px rgba(var(--primary-rgb), 0.35);
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-submit-contact:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(var(--primary-rgb), 0.5);
+    background: linear-gradient(135deg, var(--primary-light), var(--primary));
+}
+
+.form-success-message {
+    text-align: center;
+    padding: 30px;
+}
+
+.form-success-message i {
+    font-size: 3rem;
+    color: var(--success);
+    margin-bottom: 16px;
+}
+
+.form-success-message h4 {
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.form-success-message p {
+    color: var(--text-muted);
+}
+
+/* === نقشه === */
+.map-placeholder {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+}
+
+.map-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.map-placeholder:hover img {
+    transform: scale(1.03);
+}
+
+.map-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(29, 69, 98, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.map-overlay:hover {
+    background: rgba(29, 69, 98, 0.75);
+}
+
+.map-content {
+    text-align: center;
+    color: var(--white);
+}
+
+.map-content i {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.map-content h4 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+/* === ریسپانسیو === */
+@media (max-width: 991.98px) {
+    .contact-info-wrapper,
+    .contact-form-wrapper {
+        padding: 30px 24px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .page-title {
+        font-size: 2rem;
+    }
+    .map-placeholder {
+        height: 300px;
+    }
+}

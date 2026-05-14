@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امکانات | پردیس رزرو</title>
+    <meta name="description" content="امکانات بی‌نظیر هتل پردیس: استخر، اسپا، رستوران‌های بین‌المللی، سالن ورزشی، پارکینگ اختصاصی و خدمات ویژه.">
+    
+    <!-- Bootstrap 5.2 RTL -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.rtl.min.css">
+    
+    <!-- FontAwesome 7.2 Pro -->
+    <link rel="stylesheet" href="assets/FontAwesome/css/all.css">
+    
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="assets/css/app.css">
+    
+    <!-- Facilities Page Styles -->
+    <link rel="stylesheet" href="assets/css/facilities.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="ناوبری اصلی">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <div class="brand-icon">
+                    <i class="fa-solid fa-hotel"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">پردیس رزرو</span>
+                    <span class="brand-subtitle">Pardis Reserve</span>
+                </div>
+            </a>
+
+            <!-- Notification Bell-->
+            <div class="notification-bell-wrapper">
+                <button class="btn-notification" id="notificationBell" aria-label="اعلان‌ها">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="notification-badge">۳</span>
+                </button>
+                <div class="notification-dropdown" id="notificationDropdown">
+                    <div class="notification-header">
+                        <h6>اعلان‌ها</h6>
+                        <button class="btn-mark-read">خواندن همه</button>
+                    </div>
+                    <div class="notification-body">
+                        <a href="#" class="notification-item unread">
+                            <div class="notification-icon bg-info">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                            <div class="notification-content">
+                                <p>رزرو شما تأیید شد</p>
+                                <span>۵ دقیقه پیش</span>
+                            </div>
+                        </a>
+                        <a href="#" class="notification-item unread">
+                            <div class="notification-icon bg-success">
+                                <i class="fa-solid fa-tag"></i>
+                            </div>
+                            <div class="notification-content">
+                                <p>تخفیف ۲۰٪ آخر هفته</p>
+                                <span>۱ ساعت پیش</span>
+                            </div>
+                        </a>
+                        <a href="#" class="notification-item">
+                            <div class="notification-icon bg-warning">
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="notification-content">
+                                <p>نظرتان را ثبت کنید</p>
+                                <span>دیروز</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hamburger Menu Button -->
+            <button class="hamburger-menu" type="button" id="hamburgerBtn" aria-label="منو" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Nav Links + Action Buttons -->
+            <div class="navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">خانه</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rooms.html">اتاق‌ها</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="suites.html">سوئیت ها</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="facilities.html">امکانات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">درباره ما</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">تماس با ما</a>
+                    </li>
+                </ul>
+
+                <!-- Action Buttons -->
+                <div class="navbar-actions">
+                    <a href="auth.html?mode=login" class="btn btn-primary btn-nav-cta">ورود</a>
+                    <a href="auth.html?mode=signup" class="btn btn-primary btn-nav-cta">ثبت نام</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header-section">
+            <div class="page-header-overlay"></div>
+            <div class="page-header-bg lazy-bg" data-bg="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2070&auto=format&fit=crop" aria-hidden="true"></div>
+            <div class="container page-header-content">
+                <nav aria-label="breadcrumb" class="animate-fadeInUp">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">خانه</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">امکانات</li>
+                    </ol>
+                </nav>
+                <h1 class="page-title animate-fadeInUp animation-delay-100">خدمات و امکانات هتل</h1>
+                <p class="page-subtitle animate-fadeInUp animation-delay-200">هر آنچه برای یک اقامت رویایی نیاز دارید</p>
+            </div>
+        </section>
+
+        <!-- Overview Stats -->
+        <section class="stats-section section-padding-sm">
+            <div class="container">
+                <div class="row g-4 text-center">
+                    <div class="col-6 col-md-3" data-aos="fade-up">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-person-swimming stat-icon"></i>
+                            <span class="stat-number">۳</span>
+                            <span class="stat-label">استخر</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-utensils stat-icon"></i>
+                            <span class="stat-number">۵</span>
+                            <span class="stat-label">رستوران</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-spa stat-icon"></i>
+                            <span class="stat-number">۲</span>
+                            <span class="stat-label">مرکز اسپا</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-square-parking stat-icon"></i>
+                            <span class="stat-number">۲۰۰+</span>
+                            <span class="stat-label">جای پارک</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Facilities Grid -->
+        <section class="facilities-grid-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">ویژگی‌ها</span>
+                    <h2 class="section-title">امکانات ویژه پردیس</h2>
+                    <p class="section-subtitle">استانداردهای جهانی در خدمت شما</p>
+                </div>
+                
+                <div class="row g-4" id="facilitiesGridContainer">
+                    <!-- dynamically rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Premium Facilities Highlight -->
+        <section class="premium-facilities section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">VIP</span>
+                    <h2 class="section-title">خدمات ویژه و لوکس</h2>
+                    <p class="section-subtitle">برای تجربه‌ای فراتر از تصور</p>
+                </div>
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="premium-image-card">
+                            <img class="lazy-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://images.unsplash.com/photo-1596178060671-7a5a8a2b0f0e?q=80&w=1974&auto=format&fit=crop" alt="سرویس باتلر">
+                            <div class="premium-overlay">
+                                <span class="premium-badge">انحصاری</span>
+                                <h4>سرویس باتلر ۲۴ ساعته</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <div class="premium-list">
+                            <div class="premium-item">
+                                <div class="premium-icon"><i class="fa-solid fa-car"></i></div>
+                                <div class="premium-content">
+                                    <h5>ترانسفر فرودگاهی با خودرو لوکس</h5>
+                                    <p>امکان رزرو خودرو تشریفاتی از فرودگاه تا هتل</p>
+                                </div>
+                            </div>
+                            <div class="premium-item">
+                                <div class="premium-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+                                <div class="premium-content">
+                                    <h5>خوش‌آمدگویی با شامپاین</h5>
+                                    <p>پذیرایی ویژه در بدو ورود با نوشیدنی و میوه</p>
+                                </div>
+                            </div>
+                            <div class="premium-item">
+                                <div class="premium-icon"><i class="fa-solid fa-person-walking-luggage"></i></div>
+                                <div class="premium-content">
+                                    <h5>حمل بار و چمدان</h5>
+                                    <p>خدمات باربری سریع و مطمئن توسط پرسنل مجرب</p>
+                                </div>
+                            </div>
+                            <div class="premium-item">
+                                <div class="premium-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="premium-content">
+                                    <h5>Check-in و Check-out سریع</h5>
+                                    <p>امکان ورود و خروج در هر ساعت شبانه‌روز</p>
+                                </div>
+                            </div>
+                            <a href="rooms.html" class="btn btn-primary mt-3">
+                                <i class="fa-solid fa-bed me-2"></i> رزرو اتاق با خدمات ویژه
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Image Showcase -->
+        <section class="gallery-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">گالری</span>
+                    <h2 class="section-title">تصاویر امکانات</h2>
+                    <p class="section-subtitle">نگاهی به فضاهای بی‌نظیر هتل</p>
+                </div>
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- dynamically rendered -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-bg-image lazy-bg" data-bg="https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=2072&auto=format&fit=crop" aria-hidden="true"></div>
+            <div class="cta-overlay"></div>
+            <div class="container cta-content">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8" data-aos="fade-up">
+                        <h2 class="cta-title">آماده یک اقامت رویایی هستید؟</h2>
+                        <p class="cta-desc">همین حالا اتاق خود را رزرو کنید و از این امکانات لذت ببرید.</p>
+                        <div class="cta-buttons">
+                            <a href="rooms.html" class="btn btn-hero-primary">
+                                <i class="fa-solid fa-bed me-2"></i>
+                                رزرو آنلاین
+                            </a>
+                            <a href="tel:+982112345678" class="btn btn-hero-outline">
+                                <i class="fa-solid fa-phone-volume me-2"></i>
+                                ۰۲۱-۱۲۳۴۵۶۷۸
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-hotel"></i>
+                        </div>
+                        <div class="brand-text">
+                            <span class="brand-title">پردیس رزرو</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">پردیس رزرو، سامانه هوشمند رزرو هتل پردیس با بهترین قیمت و خدمات بی‌نظیر. تجربه‌ای لوکس در انتظار شماست.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="اینستاگرام"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="تلگرام"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="واتساپ"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" aria-label="توییتر"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">دسترسی سریع</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="rooms.html">اتاق‌ها</a></li>
+                        <li><a href="suites.html">سوئیت</a></li>
+                        <li><a href="facilities.html">امکانات</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">اطلاعات</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="terms.html">قوانین</a></li>
+                        <li><a href="faq.html">سوالات متداول</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-heading">تماس با ما</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> تهران، خیابان ولیعصر، هتل پردیس</li>
+                        <li><i class="fa-solid fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@pardisreserve.ir</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ۲۰۲۶ تمامی حقوق محفوظ است</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="بازگشت به بالا">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Global JS -->
+    <script src="assets/js/app.js"></script>
+    
+    <!-- Facilities Page JS -->
+    <script src="assets/js/facilities.js"></script>
+</body>
+</html>

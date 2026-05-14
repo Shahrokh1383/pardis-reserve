@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قوانین و مقررات | پردیس رزرو</title>
+    <meta name="description" content="قوانین و مقررات استفاده از سامانه پردیس رزرو و شرایط رزرو اتاق در هتل پردیس.">
+    
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="assets/FontAwesome/css/all.css">
+    <link rel="stylesheet" href="assets/css/app.css">
+    <link rel="stylesheet" href="assets/css/terms.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="ناوبری اصلی">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <div class="brand-icon">
+                    <i class="fa-solid fa-hotel"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">پردیس رزرو</span>
+                    <span class="brand-subtitle">Pardis Reserve</span>
+                </div>
+            </a>
+
+            <!-- Notification Bell-->
+            <div class="notification-bell-wrapper">
+                <button class="btn-notification" id="notificationBell" aria-label="اعلان‌ها">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="notification-badge">۳</span>
+                </button>
+                <div class="notification-dropdown" id="notificationDropdown">
+                    <div class="notification-header">
+                        <h6>اعلان‌ها</h6>
+                        <button class="btn-mark-read">خواندن همه</button>
+                    </div>
+                    <div class="notification-body">
+                        <a href="#" class="notification-item unread">
+                            <div class="notification-icon bg-info">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                            <div class="notification-content">
+                                <p>رزرو شما تأیید شد</p>
+                                <span>۵ دقیقه پیش</span>
+                            </div>
+                        </a>
+                        <a href="#" class="notification-item unread">
+                            <div class="notification-icon bg-success">
+                                <i class="fa-solid fa-tag"></i>
+                            </div>
+                            <div class="notification-content">
+                                <p>تخفیف ۲۰٪ آخر هفته</p>
+                                <span>۱ ساعت پیش</span>
+                            </div>
+                        </a>
+                        <a href="#" class="notification-item">
+                            <div class="notification-icon bg-warning">
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="notification-content">
+                                <p>نظرتان را ثبت کنید</p>
+                                <span>دیروز</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hamburger Menu Button -->
+            <button class="hamburger-menu" type="button" id="hamburgerBtn" aria-label="منو" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Nav Links + Action Buttons -->
+            <div class="navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">خانه</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rooms.html">اتاق‌ها</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="suites.html">سوئیت ها</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="facilities.html">امکانات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">درباره ما</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">تماس با ما</a>
+                    </li>
+                </ul>
+
+                <!-- Action Buttons -->
+                <div class="navbar-actions">
+                    <a href="auth.html?mode=login" class="btn btn-primary btn-nav-cta">ورود</a>
+                    <a href="auth.html?mode=signup" class="btn btn-primary btn-nav-cta">ثبت نام</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header-section">
+            <div class="page-header-overlay"></div>
+            <div class="page-header-bg lazy-bg" data-bg="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070&auto=format&fit=crop" aria-hidden="true"></div>
+            <div class="container page-header-content">
+                <nav aria-label="breadcrumb" class="animate-fadeInUp">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">خانه</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">قوانین و مقررات</li>
+                    </ol>
+                </nav>
+                <h1 class="page-title animate-fadeInUp animation-delay-100">قوانین و مقررات</h1>
+                <p class="page-subtitle animate-fadeInUp animation-delay-200">لطفاً پیش از رزرو به دقت مطالعه فرمایید</p>
+            </div>
+        </section>
+
+        <!-- Terms Content -->
+        <section class="terms-section section-padding">
+            <div class="container">
+                <div class="row">
+                    <!-- Sidebar TOC -->
+                    <div class="col-lg-3 d-none d-lg-block">
+                        <div class="terms-toc" id="termsToc">
+                            <h5>فهرست مطالب</h5>
+                            <ul>
+                                <li><a href="#section1">۱. شرایط عمومی رزرو</a></li>
+                                <li><a href="#section2">۲. پرداخت و قیمت‌ها</a></li>
+                                <li><a href="#section3">۳. لغو و استرداد</a></li>
+                                <li><a href="#section4">۴. ورود و خروج</a></li>
+                                <li><a href="#section5">۵. مسئولیت‌ها</a></li>
+                                <li><a href="#section6">۶. حریم خصوصی</a></li>
+                                <li><a href="#section7">۷. تغییرات</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Content -->
+                    <div class="col-lg-9">
+                        <div class="terms-content">
+                            <section id="section1" class="terms-block">
+                                <h3>۱. شرایط عمومی رزرو</h3>
+                                <p>تمامی رزروهای انجام‌شده از طریق سامانه پردیس رزرو (وب‌سایت، اپلیکیشن یا تماس تلفنی) منوط به پذیرش قوانین ذیل می‌باشد. کاربر با تکمیل فرایند رزرو، تأیید می‌کند که شرایط را مطالعه کرده و می‌پذیرد.</p>
+                                <ul>
+                                    <li>حداقل سن برای رزرو مستقل ۱۸ سال تمام است.</li>
+                                    <li>ارائه اطلاعات هویتی معتبر (کارت ملی یا گذرنامه) در زمان ورود الزامی است.</li>
+                                    <li>رزرو گروهی (بیش از ۵ اتاق) مشمول شرایط ویژه و نیازمند هماهنگی با بخش فروش می‌باشد.</li>
+                                </ul>
+                            </section>
+                            
+                            <section id="section2" class="terms-block">
+                                <h3>۲. پرداخت و قیمت‌ها</h3>
+                                <p>قیمت‌های درج‌شده در سایت به تومان ایران بوده و شامل مالیات بر ارزش افزوده و خدمات می‌باشد. مگر آنکه خلاف آن ذکر شده باشد. روش‌های پرداخت:</p>
+                                <ul>
+                                    <li>پرداخت آنلاین از طریق درگاه بانکی امن</li>
+                                    <li>پرداخت در محل (برای رزروهای با گزینه پرداخت در هتل)</li>
+                                </ul>
+                                <p>در صورت انتخاب پرداخت آنلاین، مبلغ کل رزرو بلافاصله از حساب شما کسر می‌شود. تأییدیه رزرو پس از پرداخت موفق از طریق ایمیل و پیامک ارسال خواهد شد.</p>
+                            </section>
+                            
+                            <section id="section3" class="terms-block">
+                                <h3>۳. سیاست لغو و استرداد وجه</h3>
+                                <p>بسته به نوع اتاق و زمان رزرو، شرایط لغو متفاوت است. جزئیات دقیق در صفحه هر اتاق ذکر شده است. به‌طور کلی:</p>
+                                <ul>
+                                    <li><strong>لغو رایگان:</strong> تا ۴۸ ساعت پیش از تاریخ ورود، ۱۰۰٪ مبلغ مسترد می‌شود.</li>
+                                    <li><strong>لغو دیر هنگام:</strong> بین ۴۸ تا ۲۴ ساعت مانده به ورود، ۵۰٪ جریمه.</li>
+                                    <li><strong>عدم حضور:</strong> در صورت عدم تشریف‌فرمایی (No-Show)، مبلغ رزرو غیرقابل استرداد است.</li>
+                                </ul>
+                                <p>برای درخواست لغو، لطفاً از طریق پنل کاربری یا تماس با پشتیبانی اقدام کنید. وجه برگشتی طی ۳ تا ۷ روز کاری به حساب شما عودت داده می‌شود.</p>
+                            </section>
+                            
+                            <section id="section4" class="terms-block">
+                                <h3>۴. مقررات ورود و خروج</h3>
+                                <ul>
+                                    <li>ساعت ورود (Check-in): از ساعت ۱۴:۰۰ به بعد.</li>
+                                    <li>ساعت خروج (Check-out): تا ساعت ۱۲:۰۰ ظهر.</li>
+                                    <li>ورود زودهنگام (Early Check-in) منوط به موجودی اتاق و با پرداخت ۵۰٪ نرخ یک شب اضافه امکان‌پذیر است.</li>
+                                    <li>خروج دیرهنگام (Late Check-out) تا ساعت ۱۵:۰۰ رایگان و پس از آن با هزینه اضافه خواهد بود.</li>
+                                </ul>
+                            </section>
+                            
+                            <section id="section5" class="terms-block">
+                                <h3>۵. مسئولیت‌ها و محدودیت‌ها</h3>
+                                <ul>
+                                    <li>هتل مسئولیتی در قبال اشیای قیمتی همراه میهمان ندارد. استفاده از صندوق امانات اتاق یا لابی توصیه می‌شود.</li>
+                                    <li>آسیب‌رسانی به اموال هتل موجب جبران خسارت طبق تعرفه‌های مصوب خواهد شد.</li>
+                                    <li>استعمال دخانیات تنها در محل‌های تعیین‌شده مجاز است.</li>
+                                    <li>ورود حیوانات خانگی تنها با هماهنگی قبلی و در اتاق‌های مشخص امکان‌پذیر است.</li>
+                                </ul>
+                            </section>
+                            
+                            <section id="section6" class="terms-block">
+                                <h3>۶. حریم خصوصی و اطلاعات</h3>
+                                <p>پردیس رزرو متعهد به حفاظت از اطلاعات شخصی شما بر اساس قوانین جمهوری اسلامی ایران است. اطلاعات شما صرفاً برای تکمیل فرایند رزرو و اطلاع‌رسانی خدمات استفاده شده و به هیچ شخص ثالثی واگذار نمی‌شود. برای جزئیات بیشتر، <a href="#">بیانیه حریم خصوصی</a> را مطالعه کنید.</p>
+                            </section>
+                            
+                            <section id="section7" class="terms-block">
+                                <h3>۷. تغییرات قوانین</h3>
+                                <p>پردیس رزرو این حق را برای خود محفوظ می‌دارد که در هر زمان قوانین و مقررات سایت را به‌روزرسانی کند. نسخه جدید از تاریخ انتشار معتبر خواهد بود. به کاربران توصیه می‌شود به‌طور دوره‌ای این صفحه را مطالعه کنند.</p>
+                            </section>
+                            
+                            <div class="terms-updated">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                آخرین به‌روزرسانی: ۲۵ اسفند ۱۴۰۴
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="cta-bg-image lazy-bg" data-bg="https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=2072&auto=format&fit=crop" aria-hidden="true"></div>
+            <div class="cta-overlay"></div>
+            <div class="container cta-content">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8" data-aos="fade-up">
+                        <h2 class="cta-title">با خیال راحت رزرو کنید</h2>
+                        <p class="cta-desc">پشتیبانی ۲۴/۷ در کنار شماست تا بهترین تجربه را داشته باشید.</p>
+                        <div class="cta-buttons">
+                            <a href="rooms.html" class="btn btn-hero-primary">
+                                <i class="fa-solid fa-bed me-2"></i>
+                                رزرو آنلاین
+                            </a>
+                            <a href="contact.html" class="btn btn-hero-outline">
+                                <i class="fa-solid fa-headset me-2"></i>
+                                تماس با پشتیبانی
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-hotel"></i>
+                        </div>
+                        <div class="brand-text">
+                            <span class="brand-title">پردیس رزرو</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">پردیس رزرو، سامانه هوشمند رزرو هتل پردیس با بهترین قیمت و خدمات بی‌نظیر. تجربه‌ای لوکس در انتظار شماست.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="اینستاگرام"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="تلگرام"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="واتساپ"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" aria-label="توییتر"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">دسترسی سریع</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="rooms.html">اتاق‌ها</a></li>
+                        <li><a href="suites.html">سوئیت</a></li>
+                        <li><a href="facilities.html">امکانات</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="footer-heading">اطلاعات</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="terms.html">قوانین</a></li>
+                        <li><a href="faq.html">سوالات متداول</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-heading">تماس با ما</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> تهران، خیابان ولیعصر، هتل پردیس</li>
+                        <li><i class="fa-solid fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@pardisreserve.ir</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ۲۰۲۶ تمامی حقوق محفوظ است</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="بازگشت به بالا">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/terms.js"></script>
+</body>
+</html>

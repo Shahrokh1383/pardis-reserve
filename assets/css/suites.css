@@ -1,0 +1,551 @@
+/* ============================================
+   suites.css - استایل‌های صفحه سوئیت‌ها
+   پردیس رزرو - Pardis Reserve
+   (کاملاً هماهنگ با rooms.css)
+   ============================================ */
+
+/* === هدر صفحه === */
+.page-header-section {
+    position: relative;
+    padding: 140px 0 80px;
+    overflow: hidden;
+}
+
+.page-header-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.page-header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(29, 69, 98, 0.85), rgba(42, 92, 130, 0.8));
+    z-index: 1;
+}
+
+.page-header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--white);
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 16px;
+    gap: 8px;
+}
+
+.breadcrumb-item {
+    font-size: 0.9rem;
+}
+
+.breadcrumb-item a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.breadcrumb-item a:hover {
+    color: var(--secondary);
+}
+
+.breadcrumb-item.active {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "\f054";
+    font-family: "Font Awesome 6 Pro";
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.5);
+    margin-left: 8px;
+    margin-right: 4px;
+    font-size: 0.7rem;
+}
+
+.page-title {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 12px;
+    color: var(--white);
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 0;
+}
+
+/* === نوار فیلتر === */
+.filter-bar-wrapper {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 40px;
+    border: 1px solid var(--border-light);
+}
+
+.filter-bar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.filter-results-count {
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.filter-results-count span {
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.filter-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* استایل سلکت مرتب‌سازی (بدون نیاز به sort-select اضافی) */
+.filter-actions .form-select {
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    padding: 8px 36px 8px 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    background-position: left 0.75rem center;
+    min-width: 200px;
+    font-family: var(--font-primary);
+}
+
+.btn-filter-toggle {
+    background: var(--light);
+    border: 2px solid var(--border-color);
+    color: var(--text-secondary);
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: var(--border-radius-sm);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all var(--transition-fast);
+}
+
+.btn-filter-toggle:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background: var(--white);
+}
+
+.filter-bar-body {
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.filter-bar-body .form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+}
+
+.form-select,
+.form-control {
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    font-family: var(--font-primary);
+    transition: all var(--transition-fast);
+}
+
+.form-select:focus,
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.1);
+}
+
+.btn-clear-filters {
+    background: var(--light);
+    color: var(--text-secondary);
+    border: 2px solid var(--border-color);
+    font-weight: 600;
+    padding: 10px;
+    border-radius: var(--border-radius-sm);
+    transition: all var(--transition-fast);
+    font-size: 0.9rem;
+}
+
+.btn-clear-filters:hover {
+    background: var(--danger);
+    color: var(--white);
+    border-color: var(--danger);
+}
+
+/* چک باکس امکانات */
+.amenities-checkboxes {
+    border-top: 1px solid var(--border-light);
+    padding-top: 16px;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 6px 12px;
+    border: 1px solid var(--border-light);
+    border-radius: 50px;
+    transition: all var(--transition-fast);
+    user-select: none;
+}
+
+.checkbox-label:hover {
+    border-color: var(--primary);
+    background: rgba(var(--primary-rgb), 0.03);
+}
+
+.checkbox-label input[type="checkbox"] {
+    display: none;
+}
+
+.checkbox-label i {
+    width: 18px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.checkbox-label:has(input:checked) {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.checkbox-label:has(input:checked) i {
+    color: var(--white);
+}
+
+/* === گرید سوئیت‌ها === */
+.suites-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+/* کارت سوئیت */
+.suite-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    transition: all var(--transition-normal);
+    display: flex;
+    flex-direction: column;
+}
+
+.suite-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: transparent;
+}
+
+.suite-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4/3;
+}
+
+.suite-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.suite-card:hover .suite-image-wrapper img {
+    transform: scale(1.08);
+}
+
+.suite-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--primary);
+    color: var(--white);
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    z-index: 2;
+}
+
+.suite-badge-vip {
+    background: linear-gradient(135deg, var(--secondary), #d4a020);
+}
+
+.suite-card-body {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.suite-meta {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.suite-meta span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.suite-meta i {
+    font-size: 0.75rem;
+    color: var(--primary);
+}
+
+.suite-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--dark);
+}
+
+.suite-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 12px;
+    flex: 1;
+}
+
+.suite-amenities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.suite-amenities span {
+    background: var(--light);
+    border-radius: 50px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.suite-amenities i {
+    color: var(--primary);
+    font-size: 0.7rem;
+}
+
+.suite-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-light);
+    margin-top: auto;
+    gap: 8px;
+}
+
+.suite-price {
+    display: flex;
+    flex-direction: column;
+}
+
+.suite-price .price-value {
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: var(--primary-dark);
+}
+
+.suite-price .price-unit {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+/* دکمه‌های عملیات (دقیقاً مانند room-buttons) */
+.btn-suite-detail {
+    background: var(--light);
+    color: var(--primary);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.btn-suite-detail:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-suite-book {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: all var(--transition-fast);
+    box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.3);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.btn-suite-book:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(var(--primary-rgb), 0.4);
+    color: var(--white);
+}
+
+/* === پاگینیشن === */
+.pagination-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.pagination {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 8px;
+}
+
+.page-item .page-link {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all var(--transition-fast);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.page-item.active .page-link {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.3);
+}
+
+.page-item.disabled .page-link {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.page-link:hover {
+    background: var(--light);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* === No Results === */
+.no-results i {
+    opacity: 0.6;
+}
+
+.no-results h4 {
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--dark);
+}
+
+/* === ریسپانسیو (کامل مشابه rooms.css) === */
+@media (max-width: 1199.98px) {
+    .suites-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .suites-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-title {
+        font-size: 2rem;
+    }
+
+    .filter-bar-top {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-actions {
+        justify-content: space-between;
+    }
+
+    .filter-actions .form-select {
+        min-width: 160px;
+    }
+
+    .filter-bar-body .row > div {
+        margin-bottom: 8px;
+    }
+
+    .checkbox-group {
+        gap: 6px 12px;
+    }
+
+    .checkbox-label {
+        font-size: 0.8rem;
+        padding: 4px 10px;
+    }
+}
